@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali — Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+      * { font-family: 'Inter', sans-serif; }
+
+      .grid-bg {
+        background-image:
+          linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+        background-size: 210px 210px;
+      }
+
+      .glow {
+        background: radial-gradient(ellipse 50% 60% at 50% 72%, rgba(30,60,120,0.18) 0%, transparent 70%);
+      }
+
+      .figure-img {
+        mask-image: linear-gradient(to top, transparent 0%, black 22%);
+        -webkit-mask-image: linear-gradient(to top, transparent 0%, black 22%);
+        filter: brightness(0.65) contrast(1.15) grayscale(0.25);
+        max-height: 62vh;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      .btn:hover .btn-icon {
+        transform: translateX(2px);
+      }
+      .btn-dl:hover .btn-icon {
+        transform: translateY(2px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="relative min-h-screen bg-[#080d1c] overflow-hidden flex flex-col" style="background-color:#080d1c;">
+
+      <!-- Grid overlay -->
+      <div class="grid-bg absolute inset-0 pointer-events-none"></div>
+
+      <!-- Glow -->
+      <div class="glow absolute inset-0 pointer-events-none"></div>
+
+      <!-- Nav -->
+      <header class="relative z-10 flex items-center gap-3 px-10 pt-8">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="36" height="36" rx="4" fill="white" fill-opacity="0.08"/>
+          <path d="M8 26L14 10H17L11 26H8Z" fill="white"/>
+          <path d="M16 26L22 10H25L19 26H16Z" fill="white"/>
+          <rect x="24" y="20" width="4" height="6" rx="1" fill="white"/>
+        </svg>
+        <span class="text-white font-bold text-xl tracking-wider">ali</span>
+      </header>
+
+      <!-- Hero -->
+      <main class="relative z-10 flex flex-col flex-1 items-center">
+
+        <!-- Heading block -->
+        <div class="mt-10 px-8 text-center max-w-5xl w-full">
+          <h1 class="text-white font-black uppercase leading-tight"
+              style="font-size:clamp(1.9rem,4.8vw,3.5rem);letter-spacing:0.05em;">
+            PRECISION IN PIXELS, PASSION IN CODE.
+          </h1>
+
+          <div class="w-full h-px mt-6 mb-5" style="background:rgba(255,255,255,0.1);"></div>
+
+          <p class="leading-relaxed max-w-2xl mx-auto"
+             style="color:rgba(255,255,255,0.5);font-size:clamp(0.82rem,1.4vw,0.97rem);">
+            I am an undergraduate and Front-end Developer with a passion for building seamless,
+            user centric web experiences. Driven by curiosity and a commitment to clean code,
+            I bridge the gap between design and functionality. I strive for excellence in every project
+          </p>
+        </div>
+
+        <!-- Figure + buttons -->
+        <div class="relative w-full flex-1 flex items-end justify-center mt-2">
+
+          <!-- Hero figure -->
+          <div style="width:clamp(260px,36vw,480px);position:relative;z-index:10;">
+            <img
+              src="https://images.pexels.com/photos/8728382/pexels-photo-8728382.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Developer figure"
+              class="figure-img"
+            />
+          </div>
+
+          <!-- CTA buttons -->
+          <div class="absolute bottom-8 right-10 flex flex-col gap-3" style="z-index:20;">
+
+            <button class="btn flex items-center gap-3 text-white font-bold uppercase text-[11px] px-7 py-[14px] rounded-full transition-all duration-200"
+                    style="border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.04);letter-spacing:0.15em;"
+                    onmouseover="this.style.background='rgba(255,255,255,0.09)';this.style.borderColor='rgba(255,255,255,0.5)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.25)'">
+              <svg class="btn-icon transition-transform duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+              VISIT THE PORTFOLIO
+            </button>
+
+            <button class="btn-dl flex items-center gap-3 text-white font-bold uppercase text-[11px] px-7 py-[14px] rounded-full transition-all duration-200"
+                    style="border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.04);letter-spacing:0.15em;"
+                    onmouseover="this.style.background='rgba(255,255,255,0.09)';this.style.borderColor='rgba(255,255,255,0.5)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.25)'">
+              <svg class="btn-icon transition-transform duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              DOWNLOAD THE CV
+            </button>
+
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </body>
+</html>
